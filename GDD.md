@@ -61,6 +61,7 @@ _planing your game_
 
 #### Week 2
 _finishing a playable build_
+
 day 1: fix screen so can bounce off, set to one jump, particle effect under objects, collision with goal no reset
 * [goals for the week, should be finishing a playable game]
 
