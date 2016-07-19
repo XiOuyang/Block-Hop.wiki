@@ -62,7 +62,7 @@ _planing your game_
 #### Week 2
 _finishing a playable build_
 
-day 1: fix screen so can bounce off, set to one jump, particle effect under objects, collision with goal no reset
+day 1:  particle effect under objects, collision with goal no reset, lyft bug(states -> refer to robot wars)
 * [goals for the week, should be finishing a playable game]
 
 #### Week 3
