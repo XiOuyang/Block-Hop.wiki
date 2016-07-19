@@ -63,6 +63,7 @@ _planing your game_
 _finishing a playable build_
 
 day 1:  particle effect under objects, collision with goal no reset, lyft bug(states -> refer to robot wars)
+day 2: particle effect, lyft
 * [goals for the week, should be finishing a playable game]
 
 #### Week 3
