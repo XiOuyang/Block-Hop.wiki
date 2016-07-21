@@ -64,6 +64,7 @@ _finishing a playable build_
 
 day 1:  particle effect under objects, collision with goal no reset, lyft bug(states -> refer to robot wars)
 day 2: particle effect, lyft
+day 3: fixed lfyt, fixed collision issue. To Do: Fix contact issue, add particle effects/lighting/animations
 * [goals for the week, should be finishing a playable game]
 
 #### Week 3
