@@ -67,6 +67,7 @@ day 2: particle effect, lyft
 day 3: fixed lfyt, fixed collision issue. To Do: Fix contact issue, add particle effects/lighting/animations
 day 4: fixed contact issues, added shadows using light source and collision
 day 5: add particle effect/animation
+TO DO: SKShader, atan2
 * [goals for the week, should be finishing a playable game]
 
 #### Week 3
