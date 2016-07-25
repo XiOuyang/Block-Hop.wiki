@@ -72,6 +72,7 @@ TO DO: SKShader, atan2
 
 #### Week 3
 * [goals for the week]
+day 1: SKShader, atan2, animations
 
 #### Week 4
 * [goals for the week, should be finishing all core gameplay]
